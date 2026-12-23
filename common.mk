@@ -122,15 +122,6 @@ PRODUCT_DEXPREOPT_SPEED_APPS += \
 # DebugFS
 PRODUCT_SET_DEBUGFS_RESTRICTIONS := true
 
-# Device settings
-# LineageOS/OPLUS per-device settings app (touchpanel edge-touch/game-mode,
-# USB fast charge, vibrator intensity). Ported from Jammy555's sm8350-common
-# Sakura branch with PowerTools (CPU/GPU/IO-scheduler tuning, game-space sync,
-# system monitor widget) excluded entirely -- not something this tree carries.
-# Selective band lock (network/) ships in a separate commit.
-PRODUCT_PACKAGES += \
-    DeviceSettings
-
 # Display
 PRODUCT_PACKAGES += \
     android.hardware.graphics.mapper@3.0-impl-qti-display \
@@ -259,7 +250,7 @@ $(call inherit-product, hardware/oplus/overlay/generic/generic.mk)
 $(call inherit-product, hardware/oplus/overlay/qssi/qssi.mk)
 
 DEVICE_PACKAGE_OVERLAYS += \
-    $(LOCAL_PATH)/overlay-lineage
+    $(LOCAL_PATH)/overlay-custom
 
 PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_PACKAGES += \
