@@ -92,7 +92,9 @@ BOARD_KERNEL_CMDLINE += kpti=off
 BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 BOARD_RAMDISK_USE_LZ4 := true
 TARGET_KERNEL_SOURCE := kernel/oneplus/sm8350
-TARGET_KERNEL_CONFIG := vendor/lahaina-qgki_defconfig
+TARGET_KERNEL_CONFIG := sakura-beyond_defconfig
+BOARD_CUSTOM_DTBIMG_MK := $(DEVICE_PATH)/sakura-beyond-images.mk
+BOARD_CUSTOM_DTBOIMG_MK := $(DEVICE_PATH)/sakura-beyond-images.mk
 
 # Platform
 BOARD_USES_QCOM_HARDWARE := true
